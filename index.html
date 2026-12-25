@@ -272,6 +272,19 @@
     background:linear-gradient(155deg,#566664,#3d4948); display:flex; align-items:center; justify-content:center;
   }
   .unit-card.soon .plaque{width:78%;}
+
+  .area-head{display:flex; align-items:baseline; gap:16px; margin:0 0 1.4rem; padding-bottom:.9rem; border-bottom:1px solid var(--line);}
+  .area-head:not(:first-of-type){margin-top:4.2rem;}
+  .area-name{font-family:'Fraunces'; font-style:italic; font-size:1.9rem; color:var(--ink);}
+  .area-sub{font-family:'Inter'; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:#6c706f;}
+  .soon-band{margin-top:4.6rem; background:var(--ink); border-radius:4px; padding:3rem 2.4rem 3.2rem; color:var(--cream);}
+  .soon-band .overline{color:var(--gold);}
+  .soon-band h3{font-size:clamp(1.7rem,3vw,2.3rem); color:var(--white); margin-bottom:.4rem;}
+  .soon-band p{font-family:'Inter'; font-size:.88rem; color:#b9c2c1; margin-bottom:2rem; max-width:52ch; font-weight:400;}
+  .soon-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:22px;}
+  @media(max-width:900px){ .soon-grid{grid-template-columns:repeat(2,1fr);} .soon-band{padding:2.2rem 1.4rem 2.4rem;} }
+  .soon-grid .plaque{padding:1.7rem 1rem;}
+  .soon-grid .plaque .p-title{font-size:1.7rem; line-height:1.05;}
   .note{
     margin-top:2.8rem; font-family:'Inter'; font-size:.82rem; color:#6c706f;
     border-left:2px solid var(--gold); padding-left:14px;
@@ -386,7 +399,7 @@
   <!-- HERO -->
   <section class="hero">
     <div class="wrap">
-      <span class="overline">a boutique short-stay collection · siolim, goa</span>
+      <span class="overline">a boutique short-stay collection · siolim &amp; arpora, goa</span>
       <h1>Hand over the keys.<br>Share in the <i>upside</i>.</h1>
       <p class="lede">Derest Haven leases your 1BHK, dresses it in considered interiors, and runs it as a fully-hosted Airbnb home — on a straightforward profit-share, so we only earn well when you do.</p>
       <div class="ctas">
@@ -396,7 +409,7 @@
       <div class="stat-strip">
         <div><span class="num">1 Yr</span><span class="lbl">In Operation</span></div>
         <div><span class="num">6 Homes</span><span class="lbl">Across Goa</span></div>
-        <div><span class="num">4.84★</span><span class="lbl">Overall Rating · 164 Reviews</span></div>
+        <div><span class="num">4.86★</span><span class="lbl">Overall Rating · 190+ Reviews</span></div>
       </div>
     </div>
   </section>
@@ -481,22 +494,23 @@
     <div class="wrap">
       <div class="head reveal">
         <div>
-          <span class="overline">currently hosting in siolim</span>
+          <span class="overline">currently hosting · siolim &amp; arpora</span>
           <h2>Our homes on Airbnb</h2>
-          <div style="margin-top:.9rem;"><span class="badge-super">🏅 Airbnb Superhost · 4.84★ from 164 reviews</span></div>
+          <div style="margin-top:.9rem;"><span class="badge-super">🏅 Airbnb Superhost · 4.86★ from 190+ reviews</span></div>
         </div>
         <p>Each Derest Haven apartment is styled and run in-house — small enough that we know every guest by name.</p>
       </div>
+      <div class="area-head reveal"><span class="area-name">Siolim</span><span class="area-sub">3 homes · North Goa</span></div>
       <div class="unit-grid">
 
         <div class="unit-card reveal">
           <div class="unit-photo">
-            <span class="rating-pill"><span class="star">★</span> 4.81 · 59 reviews</span>
+            <span class="rating-pill"><span class="star">★</span> 4.83 · 63 reviews</span>
             <span class="fave-pill">Guest Favourite</span>
             <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1532410792096741951/original/017f0e6d-1e34-47c2-b027-15214d919f06.png?im_w=720" alt="Forest-View High-Floor Apartment, Siolim" loading="lazy">
           </div>
           <div class="unit-meta">
-            <span class="u-eyebrow">Unit One</span>
+            <span class="u-eyebrow">Unit One · Siolim</span>
             <h3>Forest-View High-Floor</h3>
             <div class="tags"><span class="tag">Sleeps 3</span><span class="tag">Pool</span><span class="tag">Jacuzzi</span><span class="tag">Gym</span></div>
             <p>A sunset-facing 4th-floor 1BHK with resort-style amenities — pool, jacuzzi, steam room and gym, wrapped in greenery.</p>
@@ -506,12 +520,12 @@
 
         <div class="unit-card reveal">
           <div class="unit-photo">
-            <span class="rating-pill"><span class="star">★</span> 4.8 · 79 reviews</span>
+            <span class="rating-pill"><span class="star">★</span> 4.82 · 87 reviews</span>
             <span class="fave-pill">Guest Favourite</span>
             <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1484188039569465318/original/6ac74aec-b04e-45a9-8fcb-b0fcd66c0056.png?im_w=720" alt="Pool-View Modern 1BHK, Siolim" loading="lazy">
           </div>
           <div class="unit-meta">
-            <span class="u-eyebrow">Unit Two</span>
+            <span class="u-eyebrow">Unit Two · Siolim</span>
             <h3>Pool-View Modern 1BHK</h3>
             <div class="tags"><span class="tag">Sleeps 4</span><span class="tag">2 Balconies</span><span class="tag">Sauna</span><span class="tag">Gym</span></div>
             <p>The only 1BHK in its complex with two private, pool-facing balconies and sunrise views — plus a shared jacuzzi, sauna, gym and game lounge.</p>
@@ -521,12 +535,12 @@
 
         <div class="unit-card reveal">
           <div class="unit-photo">
-            <span class="rating-pill"><span class="star">★</span> 5.0 · 26 reviews</span>
+            <span class="rating-pill"><span class="star">★</span> 5.0 · 32 reviews</span>
             <span class="fave-pill">Guest Favourite</span>
             <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1731184921853742724/original/d78f28b7-c1dc-4289-ae7d-53276301ee01.png?im_w=720" alt="Luxury Forest-View 1BHK, Siolim" loading="lazy">
           </div>
           <div class="unit-meta">
-            <span class="u-eyebrow">Unit Three</span>
+            <span class="u-eyebrow">Unit Three · Siolim</span>
             <h3>Luxury Forest-View 1BHK</h3>
             <div class="tags"><span class="tag">Sleeps 3</span><span class="tag">Pool</span><span class="tag">Jacuzzi</span><span class="tag">Gym</span></div>
             <p>A bright, high-floor 4th-floor retreat with forest views and golden sunsets, plus access to a pool, jacuzzi, gym and steam room.</p>
@@ -534,58 +548,87 @@
           </div>
         </div>
 
-        <div class="unit-card soon reveal">
+        
+
+      </div>
+
+      <div class="area-head reveal"><span class="area-name">Arpora</span><span class="area-sub">3 homes · Near Baga Creek</span></div>
+      <div class="unit-grid">
+
+        <div class="unit-card reveal">
           <div class="unit-photo">
-            <div class="plaque">
-              <span class="nail tl"></span><span class="nail tr"></span><span class="nail bl"></span><span class="nail br"></span>
-              <span class="p-eyebrow">Unit Four</span>
-              <div class="p-title">COMING<br>SOON</div>
-              <span class="p-sub">1BHK · Siolim, Goa</span>
-            </div>
+            <span class="rating-pill"><span class="star">★</span> 5.0 · 3 reviews</span>
+            <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1841447341860640083/original/dc73511e-232d-44f8-9802-05fbc9aefaa9.png?im_w=720" alt="Lush Living 1BHK with infinity pool, Arpora" loading="lazy">
           </div>
           <div class="unit-meta">
-            <span class="u-eyebrow">Unit Four</span>
-            <h3>Opening Soon</h3>
-            <div class="tags"><span class="tag">1BHK</span><span class="tag">Siolim</span></div>
-            <p>Our fourth home is being styled and listed now — details and a live link go up the moment it's booking-ready.</p>
+            <span class="u-eyebrow">Unit Four · Arpora</span>
+            <h3>Lush Living · Infinity Pool 1BHK</h3>
+            <div class="tags"><span class="tag">Sleeps 3</span><span class="tag">Infinity Pool</span><span class="tag">Gym</span><span class="tag">Top Floor</span></div>
+            <p>A top-floor 1BHK near Baga Creek with green views, sunsets and a shared infinity pool — a short drive from Baga, Calangute and Anjuna.</p>
+            <a class="unit-link" href="https://www.airbnb.com/h/derest-haven-04" target="_blank" rel="noopener">View Listing on Airbnb →</a>
           </div>
         </div>
 
-        <div class="unit-card soon reveal">
+        <div class="unit-card reveal">
           <div class="unit-photo">
-            <div class="plaque">
-              <span class="nail tl"></span><span class="nail tr"></span><span class="nail bl"></span><span class="nail br"></span>
-              <span class="p-eyebrow">Unit Five</span>
-              <div class="p-title">COMING<br>SOON</div>
-              <span class="p-sub">1BHK · Siolim, Goa</span>
-            </div>
+            <span class="rating-pill"><span class="star">★</span> New · 2 reviews</span>
+            <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1841507579013793653/original/7cec7bbd-b383-481e-9063-c1d885bd90b8.png?im_w=720" alt="Luxe Studio Escape with infinity pool, Arpora" loading="lazy">
           </div>
           <div class="unit-meta">
-            <span class="u-eyebrow">Unit Five</span>
-            <h3>Opening Soon</h3>
-            <div class="tags"><span class="tag">1BHK</span><span class="tag">Siolim</span></div>
-            <p>Our fifth home is being styled and listed now — details and a live link go up the moment it's booking-ready.</p>
+            <span class="u-eyebrow">Unit Five · Arpora</span>
+            <h3>Luxe Studio Escape</h3>
+            <div class="tags"><span class="tag">Sleeps 2</span><span class="tag">Studio</span><span class="tag">Infinity Pool</span><span class="tag">Gym</span></div>
+            <p>A thoughtfully designed studio near Baga Creek with greenery views from the bedroom and a shared infinity pool for slow, poolside afternoons.</p>
+            <a class="unit-link" href="https://www.airbnb.com/h/derest-haven-05" target="_blank" rel="noopener">View Listing on Airbnb →</a>
           </div>
         </div>
 
-        <div class="unit-card soon reveal">
+        <div class="unit-card reveal">
           <div class="unit-photo">
-            <div class="plaque">
-              <span class="nail tl"></span><span class="nail tr"></span><span class="nail bl"></span><span class="nail br"></span>
-              <span class="p-eyebrow">Unit Six</span>
-              <div class="p-title">COMING<br>SOON</div>
-              <span class="p-sub">1BHK · Siolim, Goa</span>
-            </div>
+            <span class="rating-pill"><span class="star">★</span> 5.0 · 4 reviews</span>
+            <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-1841503125769147687/original/d83e48a7-4c37-4433-bef7-2e37a1357027.png?im_w=720" alt="Work and Stay Studio with infinity pool, Arpora" loading="lazy">
           </div>
           <div class="unit-meta">
-            <span class="u-eyebrow">Unit Six</span>
-            <h3>Opening Soon</h3>
-            <div class="tags"><span class="tag">1BHK</span><span class="tag">Siolim</span></div>
-            <p>Our sixth home is being styled and listed now — details and a live link go up the moment it's booking-ready.</p>
+            <span class="u-eyebrow">Unit Six · Arpora</span>
+            <h3>Work &amp; Stay Studio</h3>
+            <div class="tags"><span class="tag">Sleeps 2</span><span class="tag">Studio</span><span class="tag">Work Desk</span><span class="tag">Infinity Pool</span></div>
+            <p>A work-friendly studio near Baga Creek with a dedicated desk, fast Wi-Fi and access to the infinity pool and gym.</p>
+            <a class="unit-link" href="https://www.airbnb.com/h/derest-haven-06" target="_blank" rel="noopener">View Listing on Airbnb →</a>
           </div>
         </div>
 
+      </div>
 
+      <div class="soon-band reveal">
+        <span class="overline">on the way</span>
+        <h3>Four more homes opening soon</h3>
+        <p>We're styling and listing four new apartments right now. Details and live links go up as each one becomes booking-ready.</p>
+        <div class="soon-grid">
+          <div class="plaque">
+            <span class="nail tl"></span><span class="nail tr"></span><span class="nail bl"></span><span class="nail br"></span>
+            <span class="p-eyebrow">Unit Seven</span>
+            <div class="p-title">OPENING<br>SOON</div>
+            <span class="p-sub">Goa</span>
+          </div>
+          <div class="plaque">
+            <span class="nail tl"></span><span class="nail tr"></span><span class="nail bl"></span><span class="nail br"></span>
+            <span class="p-eyebrow">Unit Eight</span>
+            <div class="p-title">OPENING<br>SOON</div>
+            <span class="p-sub">Goa</span>
+          </div>
+          <div class="plaque">
+            <span class="nail tl"></span><span class="nail tr"></span><span class="nail bl"></span><span class="nail br"></span>
+            <span class="p-eyebrow">Unit Nine</span>
+            <div class="p-title">OPENING<br>SOON</div>
+            <span class="p-sub">Goa</span>
+          </div>
+          <div class="plaque">
+            <span class="nail tl"></span><span class="nail tr"></span><span class="nail bl"></span><span class="nail br"></span>
+            <span class="p-eyebrow">Unit Ten</span>
+            <div class="p-title">OPENING<br>SOON</div>
+            <span class="p-sub">Goa</span>
+          </div>
+        </div>
       </div>
       <p class="note">Own a 1BHK you'd like considered as our next listing? Get in touch below.</p>
     </div>
